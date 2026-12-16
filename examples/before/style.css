@@ -1,0 +1,6 @@
+body { font-family: sans-serif; margin: 0; color: #333; }
+.hero { background: #6f4e37; color: #c8a98f; padding: 40px; }
+.muted, footer p { color: #aaa; }
+.price { color: #e0a96d; }
+nav a { color: #888; margin-right: 12px; }
+.btn { background: #f2c94c; color: #fff; padding: 8px 16px; border: 0; }

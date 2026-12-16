@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кофейня «Зерно» — свежая обжарка каждый день</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <nav aria-label="Основное меню">
+    <a href="index.html"><img src="logo.png" alt="Кофейня «Зерно» — на главную"></a>
+    <a href="menu.html">Меню</a>
+    <a href="contact.html">Контакты</a>
+    <button type="button" class="btn" aria-label="Корзина" onclick="openCart()"><svg width="20" height="20" aria-hidden="true"><path d="M0 0h20v20H0z"/></svg></button>
+  </nav>
+  <main id="main">
+    <div class="hero">
+      <h1>Кофейня «Зерно»</h1>
+      <p>Свежая обжарка каждый день</p>
+      <button type="button" class="btn">Заказать</button>
+    </div>
+    <h2>Почему мы</h2>
+    <p class="muted">Обжариваем зерно сами, маленькими партиями.</p>
+    <img src="beans.jpg" alt="Мешок свежеобжаренных зёрен арабики">
+    <p>Новинки сезона — <a href="menu.html#new">новинки в меню</a></p>
+    <p><a href="menu.html">Посмотреть меню</a></p>
+    <video src="promo.mp4" controls>
+      <track kind="captions" src="promo.ru.vtt" srclang="ru" label="Русские субтитры">
+    </video>
+  </main>
+  <footer><p>© Кофейня «Зерно»</p></footer>
+</body>
+</html>

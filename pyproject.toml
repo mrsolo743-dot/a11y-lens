@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a11y-lens"
+version = "1.0.0"
+description = "Статическая проверка доступности HTML (по мотивам WCAG 2.2) без браузера и сети"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "mrsolo743-dot" }]
+keywords = ["accessibility", "a11y", "wcag", "html", "linter", "contrast"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "playwright>=1.40"]
+
+[project.scripts]
+a11y-lens = "a11y_lens.cli:main"
+
+[tool.setuptools]
+packages = ["a11y_lens", "a11y_lens.report"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

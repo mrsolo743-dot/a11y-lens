@@ -1,0 +1,8 @@
+body { font-family: sans-serif; margin: 0; color: #333; }
+.hero { background: #4a3324; color: #fbefe4; padding: 40px; }
+.muted, footer p { color: #595959; }
+.price { color: #8a4b0f; }
+nav a { color: #1f4f8f; margin-right: 12px; }
+.btn { background: #8a5a00; color: #fff; padding: 8px 16px; border: 0; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; }
